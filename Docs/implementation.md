@@ -254,8 +254,6 @@ The project can be improved by implementing:
 - HTTPS using SSL/TLS certificates.
 - Application Load Balancer for improved traffic management.
 - Infrastructure automation using Terraform.
-- Monitoring using Amazon CloudWatch.
-- Centralized logging and automated deployment.
 
 ## 13. Conclusion
 
